@@ -15,7 +15,7 @@
 [![Robot Unitree G1 EDU](https://img.shields.io/badge/robot-Unitree%20G1%20EDU-6F42C1?style=flat-square)](real_robot.py)
 [![Preview MuJoCo](https://img.shields.io/badge/preview-MuJoCo-009688?style=flat-square)](sim_viewer.py)
 
-**MotionLink 带领老年人做集体体操，识别参与者的姿势和面部表情，并在每次活动结束后为护理人员生成报告。**
+**MotionLink解决方案：G1人形机器人带领老年人做集体体操，识别参与者的姿势和面部表情，并在每次活动结束后为护理人员生成参与者的运动报告。**
 
 🏆 **NexTech Week Japan 2026 观众奖**
 
