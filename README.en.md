@@ -1,9 +1,5 @@
 # MotionLink: Multimodal Humanoid for Eldercare
 
-A humanoid robot that leads group exercise, reads posture and facial expressions, and turns each session into a report for care staff.
-
-🏆 **Audience Award · NexTech Week Japan 2026**
-
 [日本語](README.ja.md) | **English** | [中文](README.md)
 
 © 2026 MotionLink. All rights reserved.
@@ -19,7 +15,9 @@ A humanoid robot that leads group exercise, reads posture and facial expressions
 [![Robot Unitree G1 EDU](https://img.shields.io/badge/robot-Unitree%20G1%20EDU-6F42C1?style=flat-square)](real_robot.py)
 [![Preview MuJoCo](https://img.shields.io/badge/preview-MuJoCo-009688?style=flat-square)](sim_viewer.py)
 
-**Let Unitree G1 demonstrate radio calisthenics and guide participants with Japanese speech and camera-based feedback.**
+**A humanoid robot that leads group exercise, reads posture and facial expressions, and turns each session into a report for care staff.**
+
+🏆 **Audience Award · NexTech Week Japan 2026**
 
 This project connects motion choreography, MuJoCo previews, Qwen motion generation, speech synthesis, visual feedback, and G1 upper-body control. You do not need a robot to get started: preview the motions on your computer first, then add a camera and physical robot in stages.
 
