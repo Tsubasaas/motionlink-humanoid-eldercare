@@ -1,8 +1,8 @@
-# MotionLink: Multimodal Humanoid for Eldercare
+# MotionLink：面向养老照护的多模态人形机器人
 
-A humanoid robot that leads group exercise, reads posture and facial expressions, and turns each session into a report for care staff.
+MotionLink 带领老年人做集体体操，识别参与者的姿势和面部表情，并在每次活动结束后为护理人员生成报告。
 
-🏆 **Audience Award · NexTech Week Japan 2026**
+🏆 **NexTech Week Japan 2026 观众奖**
 
 [日本語](README.ja.md) | [English](README.en.md) | **中文**
 
