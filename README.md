@@ -1,9 +1,5 @@
 # MotionLink：面向养老照护的多模态人形机器人
 
-MotionLink 带领老年人做集体体操，识别参与者的姿势和面部表情，并在每次活动结束后为护理人员生成报告。
-
-🏆 **NexTech Week Japan 2026 观众奖**
-
 [日本語](README.ja.md) | [English](README.en.md) | **中文**
 
 © 2026 MotionLink. All rights reserved.
@@ -19,7 +15,9 @@ MotionLink 带领老年人做集体体操，识别参与者的姿势和面部表
 [![Robot Unitree G1 EDU](https://img.shields.io/badge/robot-Unitree%20G1%20EDU-6F42C1?style=flat-square)](real_robot.py)
 [![Preview MuJoCo](https://img.shields.io/badge/preview-MuJoCo-009688?style=flat-square)](sim_viewer.py)
 
-**让 Unitree G1 演示广播体操，并用日语语音和摄像头反馈带领参与者跟练。**
+**MotionLink 带领老年人做集体体操，识别参与者的姿势和面部表情，并在每次活动结束后为护理人员生成报告。**
+
+🏆 **NexTech Week Japan 2026 观众奖**
 
 本项目将动作编排、MuJoCo 预览、Qwen 动作生成、语音合成、视觉反馈和 G1 上肢控制连接起来。首次使用不需要机器人：先在电脑上播放动作，确认效果后，再逐步接入摄像头和真机。
 
