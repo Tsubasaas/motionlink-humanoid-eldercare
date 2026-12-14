@@ -1,4 +1,8 @@
-# Gymnastics Facility Robot
+# MotionLink：高齢者介護向けマルチモーダルヒューマノイドロボット
+
+高齢者の集団体操をリードし、参加者の姿勢や表情を読み取って、毎回の体操の様子を介護スタッフ向けのレポートにまとめるヒューマノイドロボットです。
+
+🏆 **NexTech Week Japan 2026 観客賞受賞**
 
 **日本語** | [English](README.en.md) | [中文](README.md)
 
