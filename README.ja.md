@@ -1,9 +1,5 @@
 # MotionLink：高齢者介護向けマルチモーダルヒューマノイドロボット
 
-高齢者の集団体操をリードし、参加者の姿勢や表情を読み取って、毎回の体操の様子を介護スタッフ向けのレポートにまとめるヒューマノイドロボットです。
-
-🏆 **NexTech Week Japan 2026 観客賞受賞**
-
 **日本語** | [English](README.en.md) | [中文](README.md)
 
 © 2026 MotionLink. All rights reserved.
@@ -19,7 +15,9 @@
 [![Robot Unitree G1 EDU](https://img.shields.io/badge/robot-Unitree%20G1%20EDU-6F42C1?style=flat-square)](real_robot.py)
 [![Preview MuJoCo](https://img.shields.io/badge/preview-MuJoCo-009688?style=flat-square)](sim_viewer.py)
 
-**Unitree G1 がラジオ体操を実演し、日本語の音声とカメラによるフィードバックで参加者の運動をサポートします。**
+**高齢者の集団体操をリードし、参加者の姿勢や表情を読み取って、毎回の体操の様子を介護スタッフ向けのレポートにまとめるヒューマノイドロボットです。**
+
+🏆 **NexTech Week Japan 2026 観客賞受賞**
 
 動作の振り付け、MuJoCo でのプレビュー、Qwen による動作生成、音声合成、画像認識、G1 の上半身制御を組み合わせたプロジェクトです。最初から実機を用意する必要はありません。まず PC 上で動作を確認し、その後カメラと実機を段階的に接続します。
 
