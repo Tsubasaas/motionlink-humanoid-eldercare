@@ -1,4 +1,8 @@
-# Gymnastics Facility Robot
+# MotionLink: Multimodal Humanoid for Eldercare
+
+A humanoid robot that leads group exercise, reads posture and facial expressions, and turns each session into a report for care staff.
+
+🏆 **Audience Award · NexTech Week Japan 2026**
 
 [日本語](README.ja.md) | **English** | [中文](README.md)
 
