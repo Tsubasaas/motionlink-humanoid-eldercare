@@ -15,7 +15,7 @@
 [![Robot Unitree G1 EDU](https://img.shields.io/badge/robot-Unitree%20G1%20EDU-6F42C1?style=flat-square)](real_robot.py)
 [![Preview MuJoCo](https://img.shields.io/badge/preview-MuJoCo-009688?style=flat-square)](sim_viewer.py)
 
-**A humanoid robot that leads group exercise, reads posture and facial expressions, and turns each session into a report for care staff.**
+**MotionLink’s solution uses the G1 humanoid robot to lead group exercise sessions for older adults, recognize participants’ postures and facial expressions, and generate a report on participants’ physical activity for care staff after each session.**
 
 🏆 **Audience Award · NexTech Week Japan 2026**
 
