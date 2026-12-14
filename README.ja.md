@@ -15,7 +15,7 @@
 [![Robot Unitree G1 EDU](https://img.shields.io/badge/robot-Unitree%20G1%20EDU-6F42C1?style=flat-square)](real_robot.py)
 [![Preview MuJoCo](https://img.shields.io/badge/preview-MuJoCo-009688?style=flat-square)](sim_viewer.py)
 
-**高齢者の集団体操をリードし、参加者の姿勢や表情を読み取って、毎回の体操の様子を介護スタッフ向けのレポートにまとめるヒューマノイドロボットです。**
+**MotionLinkのソリューションでは、ヒューマノイドロボット「G1」が高齢者の集団体操をリードし、参加者の姿勢や表情を認識します。体操が終わるたびに、参加者の運動状況をまとめたレポートを介護スタッフ向けに作成します。**
 
 🏆 **NexTech Week Japan 2026 観客賞受賞**
 
